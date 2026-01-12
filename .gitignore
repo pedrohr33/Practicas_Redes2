@@ -1,0 +1,7 @@
+/build/
+/out/
+/nbproject/private/
+*.class
+*.log
+*.iml
+hs_err_pid*.log
